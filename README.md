@@ -11,6 +11,7 @@ I started out building web and Android apps during my BCA, and I'm now channelin
 - 🏫 Completed **BCA** in March 2026 with a **7.64 CGPA**
 - 🎓 Currently pursuing **MCA in Cyber Security** from **Parul University** (Online)
 - 💼 Interned at **Armorix Technology** as a **Frontend Web Developer**
+- 🛡️ **Cybersecurity Portfolio:** [Explore My Cybersecurity Journey](https://github.com/prince-solanki-2711/cyber_security_portfolio)
 - 🛡️ Actively building my cybersecurity foundation through hands-on labs on **TryHackMe**:
   - ✅ Pre-Security
   - ✅ Cyber Security 101
@@ -30,12 +31,12 @@ Coming from a development background gives me an edge in understanding *how* sys
 
 **Development Background**
 ```
-Android Development(Java)   |   PHP   |   MySQL   |   JavaScript   |   Bootstrap   |   HTML   |   CSS   |   Python   |   React
+Android Development (Java) | PHP | MySQL | JavaScript | Bootstrap | HTML | CSS | Python | React
 ```
 
 **Cybersecurity (Learning / Blue Team Track)**
 ```
-SOC Fundamentals  |  Threat Detection  |  Log Analysis  |  Network Security  |  Incident Response Basics
+SOC Fundamentals | Threat Detection | Log Analysis | Network Security | Incident Response Basics
 ```
 
 **Platforms**
@@ -49,6 +50,7 @@ TryHackMe
 
 | Project | Description | Tech Stack |
 |---|---|---|
+| [Cybersecurity Portfolio](YOUR_CYBERSECURITY_PORTFOLIO_REPO_LINK) | My cybersecurity learning journey, hands-on TryHackMe labs, Python security tools, SOC skills, and progress toward becoming a SOC Analyst | Cybersecurity, SOC, Python |
 | [Food Ordering App](https://github.com/prince-solanki-2711/food-ordering-app) | A basic food ordering Android app with login, custom list views, and address confirmation | Java |
 | [Perfume Website](https://github.com/prince-solanki-2711/Perfume_website) | A perfume-selling e-commerce website with responsive design | PHP, MySQL, Bootstrap |
 | [Perfume Shopping App](https://github.com/prince-solanki-2711/Perfume_Shopping_App) | An Android perfume-selling app with admin, supplier, and customer panels | Java, SQLite |
