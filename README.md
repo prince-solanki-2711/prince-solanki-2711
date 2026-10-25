@@ -50,7 +50,7 @@ TryHackMe
 
 | Project | Description | Tech Stack |
 |---|---|---|
-| [Cybersecurity Portfolio](YOUR_CYBERSECURITY_PORTFOLIO_REPO_LINK) | My cybersecurity learning journey, hands-on TryHackMe labs, Python security tools, SOC skills, and progress toward becoming a SOC Analyst | Cybersecurity, SOC, Python |
+| [Cybersecurity Portfolio](https://github.com/prince-solanki-2711/cyber_security_portfolio) | My cybersecurity learning journey, hands-on TryHackMe labs, Python security tools, SOC skills, and progress toward becoming a SOC Analyst | Cybersecurity, SOC, Python |
 | [Food Ordering App](https://github.com/prince-solanki-2711/food-ordering-app) | A basic food ordering Android app with login, custom list views, and address confirmation | Java |
 | [Perfume Website](https://github.com/prince-solanki-2711/Perfume_website) | A perfume-selling e-commerce website with responsive design | PHP, MySQL, Bootstrap |
 | [Perfume Shopping App](https://github.com/prince-solanki-2711/Perfume_Shopping_App) | An Android perfume-selling app with admin, supplier, and customer panels | Java, SQLite |
